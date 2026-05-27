@@ -11,8 +11,7 @@ const RegionList = ({ handleRegionSelect, countries }) => {
         setSelectedRegion(region)
         const filtered = countries.filter(country => country.region === region)
         handleRegionSelect(region, filtered)  // pass both up
-        console.log('Region selected:', region)
-        console.log('Countries in region:', filtered)
+        
     }
 
 
